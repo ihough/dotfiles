@@ -189,6 +189,11 @@
 	# Use `hexdump` to diff binary files.
 	textconv = hexdump -v -C
 
+[fetch]
+
+	# Prune remote branches on fetch
+	prune = true
+
 [include]
 
 	# Include extra file containing user name and email.
