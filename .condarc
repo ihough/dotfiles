@@ -8,6 +8,7 @@ changeps1: false
 # Disable defaults (commercial, may vary by platform, incompatible with conda-forge)
 channels:
   - pytorch
+  - bioconda
   - conda-forge
   - nodefaults
 channel_priority: strict
