@@ -2,42 +2,46 @@
 # Formulae
 #
 
+# Official Amazon AWS command-line interface
+brew "awscli"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Programmable completion for Bash 4.2+
 brew "bash-completion@2"
+# Bash shell debugger
+brew "bashdb"
+# Climate Data Operators
+brew "cdo"
 # Disk Usage/Free Utility - a better 'df' alternative
 brew "duf"
 # Fortran language server
 brew "fortls"
-# Libraries and data formats for array-oriented scientific data
-brew "netcdf"
 # Geospatial Data Abstraction Library
 brew "gdal"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
 brew "git"
-# # Interpreted, interactive, object-oriented programming language
-# brew "python@3.13"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
 # Improved top (interactive process viewer)
 brew "htop"
-# Tools and libraries to manipulate images in select formats
-brew "imagemagick"
 # Fast Cross-Platform Package Manager
 brew "micromamba"
 # Free (GNU) replacement for the Pico text editor
 brew "nano"
+# Command-line operators for netCDF and HDF files
+brew "nco"
+# Libraries and data formats for array-oriented scientific data
+brew "netcdf"
 # AI coding agent, built for the terminal
 brew "opencode"
 # Perl-powered file rename script with many helpful built-ins
 brew "rename"
 # Utility that provides fast incremental file transfer
 brew "rsync"
-# # Powerful, clean, object-oriented scripting language
-# brew "ruby"
+# Extremely fast Python linter, written in Rust
+brew "ruff"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Code-search similar to ack
@@ -69,13 +73,11 @@ cask "cryptomator"
 cask "discord"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
-# # Multi-platform multi-messaging app
-# cask "ferdium"
-# Nerd font
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
-# Nerd font with many icons
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
-# GIT client
+# Git client
 cask "fork"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -87,8 +89,6 @@ cask "google-drive"
 cask "iterm2"
 # # Keyboard customiser
 # cask "karabiner-elements"
-# Open-source, self-hosted Slack-alternative
-cask "mattermost"
 # # Research management tool
 # cask "mendeley-reference-manager"
 # Desktop sync client for Nextcloud software products
@@ -108,12 +108,12 @@ cask "quarto"
 # # Productivity application
 # cask "quicksilver"
 # Environment for statistical computing and graphics
-# # Note: CRAN-built R (this cask) is needed for binary packages
-# cask "r-app"
+# Note: CRAN-built R (this cask) is needed for binary packages
+cask "r-app"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
-# # Data science software focusing on R and Python
-# cask "rstudio"
+# Data science software focusing on R and Python
+cask "rstudio"
 # Team communication and collaboration software
 cask "slack"
 # Text editor for code, markup and prose
@@ -141,12 +141,14 @@ cask "zotero"
 vscode "bierner.docs-view"
 # Code linter + formatter
 vscode "charliermarsh.ruff"
+# Path autocompletion
+vscode "christian-kohler.path-intellisense"
 # Fortran language extensions
 vscode "fortran-lang.linter-gfortran"
 # Colour theme
 vscode "github.github-vscode-theme"
-# Path autocompletion
-vscode "ionutvmi.path-autocomplete"
+# Mistral AI extension
+vscode "mistralai.mistral-vibe-code"
 # Container extensions
 vscode "ms-azuretools.vscode-containers"
 # Python language extensions
@@ -178,3 +180,8 @@ vscode "reditorsupport.r"
 vscode "reditorsupport.r-syntax"
 # TOML syntax highlighting
 vscode "tamasfe.even-better-toml"
+# Snakemake extensions
+vscode "snakemake.snakemake-lang"
+vscode "tfehlmann.snakefmt"
+# Mermaid graph viewer
+vscode "vstirbu.vscode-mermaid-preview"
