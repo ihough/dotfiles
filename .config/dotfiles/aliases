@@ -48,17 +48,17 @@ alias egrep='egrep --color=auto'
 # ls
 #
 
-# List all files colorized in long format, directories first
+# List all files colorized in long format
 alias l='ls -lFh --group-directories-first'
 
-# List all files colorized in long format, excluding . and .., directories first
+# List all files colorized in long format, excluding . and ..
 alias la='ls -lAFh --group-directories-first'
 alias ll='ls -lAFh --group-directories-first'
 
 # List only directories in current dir
 alias ld="ls -lFh | grep --color=never '^d'"
 
-# List only hidden files in current dir, directories first
+# List only hidden files in current dir
 alias lh='ls -lFhd --group-directories-first .?*'
 
 #

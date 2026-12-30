@@ -1,3 +1,7 @@
+# ~/.bash_profile: executed by bash(1) for login shells.
+# See /usr/share/doc/bash/examples/startup-files (in the package bash-doc) for
+# examples
+
 # Set locale and default group for interactive SSH shells
 if [[ $- == *i* && -n "$SSH_CONNECTION" ]]; then
   if [ -f "$HOME/.i18n" ]; then
