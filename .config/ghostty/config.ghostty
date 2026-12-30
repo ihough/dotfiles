@@ -1,2 +1,5 @@
 theme = GitHub Dark Default
 quit-after-last-window-closed = true
+working-directory = home
+window-inherit-working-directory = false
+split-divider-color = #5f5f5f
