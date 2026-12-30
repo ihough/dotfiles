@@ -173,6 +173,10 @@
 	remoteBranch = cyan
 	unmerged = blue
 
+[credential]
+
+	helper = osxkeychain
+
 [diff]
 
 	# Color moved lines of code.
