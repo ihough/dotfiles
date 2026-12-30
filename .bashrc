@@ -66,8 +66,15 @@ if type __git_main &> /dev/null; then
   __git_complete g __git_main
 fi
 
-# Add `killall` tab completion for common apps
-complete -o "nospace" -W "Dock Finder iTunes SystemUIServer Terminal" killall
+# Enable tab completion for `micromamba` and `mm`
+if command -v micromamba &> /dev/null; then
+  _umamba_bash_completions()
+  {
+    COMPREPLY=($(micromamba completer "${COMP_WORDS[@]:1}"))
+  }
+  complete -o default -F _umamba_bash_completions micromamba
+  complete -o default -F _umamba_bash_completions mm
+fi
 
 #
 # Misc options
