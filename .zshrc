@@ -45,6 +45,9 @@ unset __mamba_setup
 # Add Homebrew's tab completions
 FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
 
+# Add cdo completions (downloaded from https://code.mpimet.mpg.de/projects/cdo/files)
+source $(brew --prefix cdo)/contrib/cdoCompletion.zsh
+
 # Enable full zsh completions
 autoload -Uz compinit
 compinit
